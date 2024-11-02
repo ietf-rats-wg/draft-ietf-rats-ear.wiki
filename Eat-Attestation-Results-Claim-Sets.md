@@ -5,6 +5,7 @@ This is a preliminary work to lay down all the technology specific claims, which
 ## Intel TDX specific claims
 
 This section covers all the claims under Intel TDX that will be registered to be included as part of EAR extensions.
+
 <html xmlns:v="urn:schemas-microsoft-com:vml"
 xmlns:o="urn:schemas-microsoft-com:office:office"
 xmlns:x="urn:schemas-microsoft-com:office:excel"
