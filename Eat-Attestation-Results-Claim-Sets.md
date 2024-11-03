@@ -25,3 +25,27 @@ This section covers all the claims under Intel TDX that will be registered to be
 
 
 ## Arm CCA specific claims
+
+|Vendor|Technology|Claim Name|Type|Description|
+|:----|:----|:----|:----|:----|
+|Arm |CCA|arm.cca.platform-challenge|A byte array of restricted length|It is either 32, 48 or 64 bytes only|
+|Arm|CCA|arm.cca.platform-implementation-id|A byte array of 32 bytes|Represents the Class ID of the PSA Immutable RoT|
+| | |arm.cca.platform-instance-id|Of type EAT.UEID, A byte array in the range 7-33 bytes| |
+| | |arm.cca.platform-config|A byte array of variable length|Set of chosen implementations of the CCA platform|
+| | |arm.cca.platform-lifecycle|2 byte element which is a bitmap|LifeCycle state of CAA Platform|
+| | |arm.cca.platform-service-indicator|a text string|Indicates the verification service this attester evidence can be verified|
+| | |arm.cca.platform-hash-algorithm-id|a text string|Algorithm Identifier|
+| | |arm.cca.platform-sw-components.measurement-description|a text string|Type of SW Component|
+| | |arm.cca.platform-sw-components.measurement-type|a text string|Name of the SW Component|
+| | |arm.cca.platform-sw-components.measurement-value|A byte array |DIGEST of SW Component|
+| | |arm.cca.platform-sw-components.version|A string| |
+| | | | | |
+| | |arm.cca.realm-challenge| | |
+| | |arm.cca.realm-personalization-value|An intger|A number for Realms which has same Realm Initial Measurements|
+| | |arm.cca.realm-initial-measurements|A byte array|Measurements of Initial contents of Realm|
+| | |arm.cca.realm-extensible-meas0|A byte array|Extensible Register 0|
+| | |arm.cca.realm-extensible-meas1|A byte array|Extensible Register 1|
+| | |arm.cca.realm-extensible-meas2|A byte array|Extensible Register 2|
+| | |arm.cca.realm-extensible-meas3|A byte array|Extensible Register 3|
+| | |arm.cca.realm-publich-key-hash-algo-id|A text string| |
+| | |arm.cca.realm-public-key-id|A byte array|Fixed length of 97 for raw public keys|
