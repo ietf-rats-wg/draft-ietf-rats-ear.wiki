@@ -52,9 +52,9 @@ This section covers all the claims under Intel TDX that will be registered to be
 
 ## AMD SEV-SNP specific claims
 
-The AMD SEV-SNP attestation scheme in contains measurements of security-relevant configuration of the AMD SEV-SNP Platform and the launch configuration of a SEV-SNP VM.
+The AMD SEV-SNP attestation scheme contains measurements of security-relevant configuration of the AMD SEV-SNP Platform and the launch configuration of a SEV-SNP VMs.
 
-Below are the Evidence Claims which can be reflected in the EAT Attestation Results as Claims for AMD-SEV-SNP Profile
+Below are the Evidence Claims which can be reflected in the EAT Attestation Results(EAR) as Claims for AMD-SEV-SNP Profile
 
 | Vendor | Technology | Claim Name                          | Type                            | Description                                                                                                                                        |
 | ------ | ----------- | ----------------------------------- | ------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------- |
