@@ -49,3 +49,31 @@ This section covers all the claims under Intel TDX that will be registered to be
 | | |arm.cca.realm-extensible-meas3|A byte array|Extensible Register 3|
 | | |arm.cca.realm-publich-key-hash-algo-id|A text string| |
 | | |arm.cca.realm-public-key-id|A byte array|Fixed length of 97 for raw public keys|
+
+## AMD SEV-SNP specific claims
+
+The AMD SEV-SNP attestation scheme in contains measurements of security-relevant configuration of the AMD SEV-SNP Platform and the launch configuration of a SEV-SNP VM.
+
+Below are the Evidence Claims which can be reflected in the EAT Attestation Results as Claims for AMD-SEV-SNP Profile
+
+| Vendor | Technology | Claim Name                          | Type                            | Description                                                                                                                                        |
+| ------ | ----------- | ----------------------------------- | ------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------- |
+| AMD    | SEV-SNP     | amd.sev-snp.platform.current_tcb    | uint64                          | Security Version Numbers (SVNs) of the currently executing platform firmware and microcode                                                         |
+| AMD    | SEV-SNP     | amd.sev-snp.platform.reported_tcb   | uint64                          | Hypervisor has option to report a lower version to ease continuity on TCB update                                                                   |
+| AMD    | SEV-SNP     | amd.sev-snp.platform.launch_tcb     | uint64                          | SVNs of the version of the platform firmware and microcode at time of launch of this guest                                                         |
+| AMD    | SEV-SNP     | amd.sev-snp.platform.committed_tcb  | uint64                          | SVNs of the anti-rollback minimum of the platform firmware and microcode                                                                           |
+| AMD    | SEV-SNP     | amd.sev-snp.platform.platform-info  | 8 byte array of bit mask        | Indicates properties of the platform configuration, such as whether whole system memory encryption or Simultaneous Multithreading (SMT) is enabled |
+| AMD    | SEV-SNP     | amd-sev-snp.platform.report_version | 32 bit integer                  | Version of the Evidence Report                                                                                                                     |
+| AMD    | SEV-SNP     | amd-sev-snp.platform.chip-id        | 64 byte                         |                                                                                                                                                    |
+| AMD    | SEV-SNP     | amd-sev-snp.guest.repor_data        | 64 byte  array                  | Guest supplied user data                                                                                                                           |
+| AMD    | SEV-SNP     | amd-sev-snp.guest.measurement       | 48 byte (384 bits)              | Guest Measurement at Launch                                                                                                                        |
+| AMD    | SEV-SNP     | amd-sev-snp.guest.id-key-digest     | 48 byte (384 bit)               | Digest of the Key that signed the ID BLOCK                                                                                                         |
+| AMD    | SEV-SNP     | amd-sev-snp.guest.auhor-key-digest  | 48 byte (384 bit)               | Digest of the Key that identifies the owner                                                                                                        |
+| AMD    | SEV-SNP     | amd-sev-snp.guest.report_id         | 32 byte array                   | Connects this attestation report to its migration agent’s report, if one is present.                                                               |
+| AMD    | SEV-SNP     | amd-sev-snp.guest.report_id_ma      | 32 byte array                   | Connects this attestation report to its migration agent’s report, if one is present.                                                               |
+| AMD    | SEV-SNP     | amd-sev-snp.guest.guest_svn         | uint64                          | SVN of the Guest                                                                                                                                   |
+| AMD    | SEV-SNP     | amd-sev-snp.guest.guest_policy      | 8 byte array indicating  policy | Guest Policy                                                                                                                                       |
+| AMD    | SEV-SNP     | amd-sev-snp.guest.family_id         | 16 byte array                   | Guest image identification information                                                                                                             |
+| AMD    | SEV-SNP     | amd-sev-snp.guest.image_id          | 16 byte array                   | Guest image identification information                                                                                                             |
+| AMD    | SEV-SNP     | amd-sev-snp.guest.vmpl              | 4 byte (32 bit integer )        | Guest Virtual Machine Previlege Level                                                                                                              |
+|        |             |                                     |                                 |                                                                                                                                                    |
