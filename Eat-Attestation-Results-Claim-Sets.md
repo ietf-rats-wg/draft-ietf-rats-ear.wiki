@@ -2,6 +2,8 @@
 
 This is a preliminary work to lay down all the technology specific claims, which would be registered under the Eat Attestation Results Extension.
 
+TODO: check https://github.com/thomas-fossati/draft-ear/wiki/Eat-Attestation-Results-Claim-Sets
+
 ## Intel TDX specific claims
 
 This section covers all the claims under Intel TDX that will be registered to be included as part of EAR extensions.
