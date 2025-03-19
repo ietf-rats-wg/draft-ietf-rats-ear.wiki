@@ -4,7 +4,7 @@ This is a preliminary work to lay down all the technology specific claims, which
 
 ---
 
-**TODO:** Seek harmonisation with https://github.com/thomas-fossati/draft-ear/wiki/Eat-Attestation-Results-Claim-Sets
+**TODO:** Seek harmonisation with [CoCo “parsed claims”](https://github.com/confidential-containers/trustee/blob/main/attestation-service/docs/parsed_claims.md) typographical conventions.
 
 ---
 
